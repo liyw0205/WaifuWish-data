@@ -1,0 +1,786 @@
+{
+  "series": "西游",
+  "series_id": "XY",
+  "count": 89,
+  "cards": [
+    {
+      "id": "XY-001",
+      "name": "齐天大圣·孙悟空",
+      "type": "人物",
+      "rarity": "UR",
+      "prompt": "Female Sun Wukong, golden-brown wild hair, monkey ears and slender tail, golden eyes, cocky grin, crimson armor crop, phoenix-feather band, gold staff, storm clouds, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: red-gold lotus dudou, thin side ties, phoenix-red silk, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "walking forward then looking back over shoulder, one leg stepped ahead, hips turned, adult contrapposto",
+      "pose_id": "P01_回眸迈步"
+    },
+    {
+      "id": "XY-002",
+      "name": "唐三藏",
+      "type": "人物",
+      "rarity": "UR",
+      "prompt": "Female Tang Sanzang, golden lotus crown, gentle sleepy eyes, white-red monastic robe, nine-ring staff, lotus light, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "leaning one shoulder against a pillar or her own signature weapon, hip cocked, one knee bent, eye contact",
+      "pose_id": "P02_扶物扭胯"
+    },
+    {
+      "id": "XY-003",
+      "name": "观音菩萨",
+      "type": "人物",
+      "rarity": "UR",
+      "prompt": "Female Guanyin, jeweled crown, compassionate half-lids, white silk dress, willow and vase, giant lotus, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "seated on a high ledge, one knee up, the other leg dangling, relaxed confident adult pose, low camera",
+      "pose_id": "P03_高台坐姿"
+    },
+    {
+      "id": "XY-004",
+      "name": "六耳猕猴",
+      "type": "人物",
+      "rarity": "UR",
+      "prompt": "Female Six-Eared Macaque, ash-grey hair, six pointed ears, purple eyes, cruel smirk, black-violet armor, twin staves, void cracks, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: moon-white jade dudou, osmanthus gold thread, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "sitting sideways with long legs crossed at the knee, chin on hand, coy smile, torso to camera",
+      "pose_id": "P04_交腿侧坐"
+    },
+    {
+      "id": "XY-005",
+      "name": "猪八戒",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Zhu Bajie, pink pig ears and curly tail, short pink hair, earth-tone monk robe, rake, autumn field, steamed bun, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "kneeling on one knee, other foot planted, torso upright, one hand on raised knee, intense eye contact",
+      "pose_id": "P05_单膝跪"
+    },
+    {
+      "id": "XY-006",
+      "name": "沙悟净",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Sha Wujing, long teal hair, calm eyes, dark-blue travel dress, skull-bead cord, staff, river shallows, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "leaning forward with hands on knees, teasing adult smile, low camera, clothes stay on",
+      "pose_id": "P06_扶膝前倾"
+    },
+    {
+      "id": "XY-007",
+      "name": "白龙马·敖烈",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female White Dragon Horse Ao Lie 白龙马·敖烈, instantly recognizable: silver-white long hair with pale-cyan dragon-horn hairpins, sea-cyan eyes, white-and-teal dragon-scale traveling robe, holding a jade bridle tassel, river mist, elegant dragon-prince identity as adult woman, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: black-gold scorpion-thread dudou, amber beads, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "perched on a railing, one leg dangling, one hand on rail, playful adult glance",
+      "pose_id": "P07_栏杆垂腿"
+    },
+    {
+      "id": "XY-008",
+      "name": "牛魔王",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Bull Demon King, black bull horns, dark-red hair, golden eyes, bronze scale armor dress, huge axe, lava field, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "half-turn to camera, one hand adjusting hair, other at waist, face fully visible",
+      "pose_id": "P08_拨发半转"
+    },
+    {
+      "id": "XY-009",
+      "name": "铁扇公主",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Princess Iron Fan, banana-leaf fan, proud beauty, crimson palanquin dress, banana grove wind, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut. ANATOMY LOCK two arms two legs, banana fan in one hand, no extra or dislocated limbs.",
+      "vibe": "onee",
+      "unique_pose": "mostly back view but face turned clearly to camera, sensual spine curve, one heel lifted",
+      "pose_id": "P09_回身脊线"
+    },
+    {
+      "id": "XY-010",
+      "name": "红孩儿",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Red Boy, twin flame-red side tails, orange eyes, red battle crop and slit skirt, fire wheels, volcanic rim, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: white-fox fur-trim dudou, rose inner lining, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "mid-step turn, sleeves or hem swinging, looking at viewer, weight on one leg",
+      "pose_id": "P10_回身迈步"
+    },
+    {
+      "id": "XY-011",
+      "name": "二郎神",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Erlang Shen, third eye, silver ponytail, white-gold armor, three-pointed blade, howling hound, mountain, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "walking toward camera, purposeful adult stride, fabric flowing behind, face to lens",
+      "pose_id": "P11_迈步迎镜"
+    },
+    {
+      "id": "XY-012",
+      "name": "白骨夫人",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Lady White Bone as elegant pale bishoujo, bone-white long hair, cool beauty, fully clothed white-silver immortal dress, skull hairpin only as ornament, grave-mist moon terrace, 2D anime gacha splash, adult 18-24, unique face, NOT horror NOT corpse, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "arms lightly crossed, elegant contrapposto, head tilted, one hip out, not a side-stock stand",
+      "pose_id": "P12_抱臂斜头"
+    },
+    {
+      "id": "XY-013",
+      "name": "金翅大鹏雕",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Golden-Winged Peng, gold wings, sharp eyes, gold-black armor dress, cliff sky, standing splash or dynamic readable pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean lineart, huge glossy anime eyes, pretty doll face, adult 18-24, unique face, freckle-free, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: vermilion shrine dudou, small suzu bell tie, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "side-sit on stone, one knee raised, chin on knuckles, lazy confident vibe, long legs readable",
+      "pose_id": "P13_石上懒坐"
+    },
+    {
+      "id": "XY-014",
+      "name": "黄眉大王",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Yellow-Brow King 黄眉大王, instantly recognizable: golden-yellow long brows like silk ribbons, amber eyes, monk-king yellow kasaya reworked as adult fitted robe with gold vajra pattern, holding a small yellow-brow kasaya pouch, temple dusk, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "ascending two steps, looking back, one hand on rail or weapon, long legs emphasized",
+      "pose_id": "P14_登阶回望"
+    },
+    {
+      "id": "XY-015",
+      "name": "玉面狐狸",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Jade-Faced Fox 玉面狐狸, instantly recognizable: snow-white fox ears, fluffy white tails, peach-pink eyes, white-and-rose fox-fur cape over fitted red inner dress, jade-fox hairpin, mountain manor night, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "holding her signature weapon low at the hip, looking back over shoulder, adult stance",
+      "pose_id": "P15_持械回眸"
+    },
+    {
+      "id": "XY-016",
+      "name": "蜘蛛精",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Spider Demoness 蜘蛛精, instantly recognizable: glossy black-purple long hair with crimson hair-sticks, amethyst eyes, dark-violet web-lace adult dress, silver spider hair ornament, cave silk threads behind her, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: wine-red slit dudou, gold cloud piping, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "reclining on one elbow, legs extended and slightly crossed at ankles, looking at camera",
+      "pose_id": "P16_半躺支肘"
+    },
+    {
+      "id": "XY-017",
+      "name": "蝎子精",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Scorpion Spirit 蝎子精, instantly recognizable: ink-black hair with a gold scorpion hair-crown, sharp gold eyes, black-gold desert dancer armor-dress, thin scorpion-tail ornament at hip (stylized, not extra limb), Pipa cave lanterns, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "lounging sideways on a throne or rock seat, one leg over the armrest, chin lifted",
+      "pose_id": "P17_王座斜倚"
+    },
+    {
+      "id": "XY-018",
+      "name": "女儿国国王",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Queen of Women 女儿国国王, instantly recognizable: regal black-gold phoenix hair crown, dark eyes, crimson-gold queen hanfu with wide sleeves, holding a jade royal seal, women's-kingdom palace, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "paused mid-stride with one foot on a step, twisting torso to look back, hair swinging",
+      "pose_id": "P18_拔足回看"
+    },
+    {
+      "id": "XY-019",
+      "name": "太上老君",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Taishang Laojun 太上老君 as adult woman, instantly recognizable: silver-white immortal hair in high coil, calm gold eyes, indigo-and-white bagua daoist robe fully designed, holding a small alchemy gourd, Tushita palace clouds, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: ink-violet web-lace dudou, silver spider knot, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "one hand touching hair ornament or crown, body in three-quarter, sultry side glance",
+      "pose_id": "P19_抚冠侧目"
+    },
+    {
+      "id": "XY-020",
+      "name": "镇元子",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Zhenyuanzi 镇元子 as adult woman, instantly recognizable: earth-brown hair with ginseng-leaf hairpin, gentle green eyes, ochre-green earth-immortal robe, holding a ginseng fruit, Wuzhuang temple, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "standing with cloak or sleeves blown open, hip out, facing camera, not T-pose",
+      "pose_id": "P20_披风敞立"
+    },
+    {
+      "id": "XY-021",
+      "name": "九头虫",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Nine-Headed Worm 九头虫, instantly recognizable: dark teal hair with nine small jade-snake hair ornaments, cold green eyes, river-black scale dress, holding a water-pearl, river palace, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "sitting on the ground with one knee up, arm resting on the knee, adult idle allure",
+      "pose_id": "P21_坐地支膝"
+    },
+    {
+      "id": "XY-022",
+      "name": "黄风大圣",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Yellow-Wind Sage 黄风大圣, instantly recognizable: sand-gold hair, slit sand-colored eyes, ochre wind-monk robe with flying-sand scarf, holding a samadhi wind gourd, yellow-wind cave, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: sand-gold dudou, flying-sand cloud pattern, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "leaning both elbows on a high railing, back slightly arched, looking over shoulder",
+      "pose_id": "P22_凭栏远眺"
+    },
+    {
+      "id": "XY-023",
+      "name": "龙王敖广",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Dragon King Ao Guang 龙王敖广 as adult woman, instantly recognizable: sea-blue hair, horn-like crystal hairpins, teal-gold dragon-king robe, holding a tide-controlling pearl, East Sea crystal palace, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "raising her signature prop near the shoulder, weight on one hip, teasing smile",
+      "pose_id": "P23_举物过肩"
+    },
+    {
+      "id": "XY-024",
+      "name": "玉兔精",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Jade Rabbit spirit 玉兔精 from Journey to the West, instantly recognizable: adult 18-plus woman, long SILVER-WHITE hair, matching white rabbit ears with pink inner, ruby-red eyes, small jade moon mark on forehead, pretty anime face, white-jade moon-palace dress with gold osmanthus embroidery, fitted adult cut, high side slit, red inner ribbon, holding a jade mortar-and-pestle (elixir), full moon and osmanthus night behind her, Chang'e attendant yaojing identity. 2D anime bishoujo gacha splash, Fate/Azur Lane quality, cel-shading, Kyoto Animation lighting, huge glossy eyes, NOT 3D NOT realistic, NOT generic purple-haired bunny girl, NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "seiza-like adult kneel but torso twisted toward camera, hands on thighs, looking up",
+      "pose_id": "P24_跪坐回身"
+    },
+    {
+      "id": "XY-025",
+      "name": "黑熊精",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Black Bear Spirit 黑熊精, instantly recognizable: ink-black hair, amber bear-spirit eyes, black-gold mountain-king armor-robe, holding a black-iron staff, Guanyin temple mountain night, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: indigo bagua dudou, tiny alchemy-gourd charm, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "one foot on a higher stone, leaning an elbow on that knee, looking down at viewer",
+      "pose_id": "P25_踏石俯视"
+    },
+    {
+      "id": "XY-026",
+      "name": "灵感大王",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Inspiration King 灵感大王, instantly recognizable: river-green hair, frog-gold eyes, teal-bronze aquatic general armor-dress, holding a short trident, Black River camp, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "caught mid-adjusting her own collar or sash, looking up as if noticed, coy adult face",
+      "pose_id": "P26_整理衣襟"
+    },
+    {
+      "id": "XY-027",
+      "name": "独角兕大王",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Unicorn-Si King 独角兕大王, instantly recognizable: pale-gold hair, single jade horn hair-ornament, white-gold rhinoceros-spirit armor-dress, holding a white jade lance, Jindou cave, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "lying on side on silk or grass, knees slightly bent, head propped on hand, full body in frame",
+      "pose_id": "P27_侧卧曲腿"
+    },
+    {
+      "id": "XY-028",
+      "name": "赛太岁",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Sai Taisui 赛太岁, instantly recognizable: lion-gold hair, fierce amber eyes, crimson-gold beast-king armor-dress, holding a short hooked spear, Lion-Camel ridge, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: apricot-blossom dudou, pale pink silk, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "drawing or resting a signature blade across the back, twisted torso, eyes on camera",
+      "pose_id": "P28_回身拔剑"
+    },
+    {
+      "id": "XY-029",
+      "name": "昴日星官",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Mao-ri Star Officer 昴日星官, instantly recognizable: rooster-gold hair crest ornament, bright amber eyes, vermilion star-official robe, holding a feather fan, dawn clouds, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "holding a signature treasure at chest height, walking slowly, glancing aside",
+      "pose_id": "P29_捧物胸前"
+    },
+    {
+      "id": "XY-030",
+      "name": "嫦娥仙子",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Chang'e 嫦娥仙子, instantly recognizable: ink-black cloud-bun with white osmanthus pins, clear moon-pale face, white-silver moon-palace gown, holding a jade pestle or osmanthus branch, full moon, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "back against a pillar, ankles crossed, one heel up, arms behind the pillar",
+      "pose_id": "P30_靠柱交踝"
+    },
+    {
+      "id": "XY-031",
+      "name": "金角大王",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Golden Horn King 金角大王, instantly recognizable: bright gold hair, sharp gold eyes, crimson-gold cave-king armor-dress, holding a purple-gold gourd, Lotus Cave, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: ice-blue snow dudou, frost embroidery, worn with her signature outer pieces still readable. ANATOMY LOCK two arms two legs, one gourd, no extra or dislocated limbs.",
+      "vibe": "onee",
+      "unique_pose": "adult low crouch, signature weapon across knees, sharp upward gaze, not a child squat",
+      "pose_id": "P31_蹲踞持械"
+    },
+    {
+      "id": "XY-032",
+      "name": "银角大王",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Silver Horn King 银角大王, instantly recognizable: silver-white hair, ice-silver eyes, white-silver cave-king armor-dress, holding a jade purification bottle, Lotus Cave, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "gathering long hair over one shoulder while looking back, hip shifted, mid shot to full body",
+      "pose_id": "P32_回眸揽发"
+    },
+    {
+      "id": "XY-033",
+      "name": "黄袍怪",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Yellow-Robe Demon 黄袍怪, instantly recognizable: honey-gold hair, warm brown eyes, yellow-gold princely robe with star patterns, holding a short saber, Quicksand / star-prince identity as adult woman, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "walking forward then looking back over shoulder, one leg stepped ahead, hips turned, adult contrapposto",
+      "pose_id": "P01_回眸迈步"
+    },
+    {
+      "id": "XY-034",
+      "name": "白鼠精",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female White Rat Spirit 白鼠精, instantly recognizable: snow-white hair, pink-ruby eyes, white-silver rat-spirit dress with tiny jade bells, holding a stolen treasure pouch, Bottomless Cave, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: fox-peach silk dudou with gold fox embroidery, loose side strings, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "leaning one shoulder against a pillar or her own signature weapon, hip cocked, one knee bent, eye contact",
+      "pose_id": "P02_扶物扭胯"
+    },
+    {
+      "id": "XY-035",
+      "name": "灵吉菩萨",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Lingji Bodhisattva 灵吉菩萨 as adult woman, instantly recognizable: indigo-black hair, calm violet eyes, white-gold bodhisattva robe with flying wind sash, holding a Wind-Calming pill gourd, Little Sumeru, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "seated on a high ledge, one knee up, the other leg dangling, relaxed confident adult pose, low camera",
+      "pose_id": "P03_高台坐姿"
+    },
+    {
+      "id": "XY-036",
+      "name": "托塔天王",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Pagoda-Bearing Heavenly King 托塔天王 as adult woman, instantly recognizable: black-gold general hair crown, stern phoenix eyes, gold-and-white heavenly-king armor-dress, holding a small luminous pagoda, South Heaven Gate, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut. ANATOMY LOCK two arms two legs, pagoda in one hand, no extra or dislocated limbs.  ANATOMY LOCK: exactly ONE head, TWO arms, TWO hands, TWO legs, TWO feet. Pagoda in her LEFT hand only, weapon or empty RIGHT hand. No third arm, no extra hand, no fused fingers. Full body readable.",
+      "vibe": "onee",
+      "unique_pose": "sitting sideways with long legs crossed at the knee, chin on hand, coy smile, torso to camera",
+      "pose_id": "P04_交腿侧坐"
+    },
+    {
+      "id": "XY-037",
+      "name": "如意真仙",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Ruyi Immortal 如意真仙, instantly recognizable: pale-green hair, cool green eyes, white-green herbal-immortal robe, holding a ruyi scepter, Jindou mountain, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: teal dragon-scale dudou, crystal horn clasp, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "kneeling on one knee, other foot planted, torso upright, one hand on raised knee, intense eye contact",
+      "pose_id": "P05_单膝跪"
+    },
+    {
+      "id": "XY-038",
+      "name": "巡山小妖",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female mountain-patrol yokai 巡山小妖 as adult 18+ woman, instantly recognizable: russet short-long hair, keen yellow eyes, patched green-brown scout armor-dress, holding a signal horn, mountain path, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "leaning forward with hands on knees, teasing adult smile, low camera, clothes stay on",
+      "pose_id": "P06_扶膝前倾"
+    },
+    {
+      "id": "XY-039",
+      "name": "天庭卫士",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Heavenly Court Guard 天庭卫士 as adult woman, instantly recognizable: neat black hair under a small gold helm-ornament, clear eyes, white-gold cloud armor-dress, holding a long ji halberd, cloud battlements, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "perched on a railing, one leg dangling, one hand on rail, playful adult glance",
+      "pose_id": "P07_栏杆垂腿"
+    },
+    {
+      "id": "XY-040",
+      "name": "虎力大仙",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Tiger-Power Immortal 虎力大仙, instantly recognizable: amber-striped hair ornaments, gold tiger eyes, orange-black daoist robe, holding a tiger-head censer, Chechi kingdom, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: crimson queen dudou under open phoenix robe, gold frogs, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "half-turn to camera, one hand adjusting hair, other at waist, face fully visible",
+      "pose_id": "P08_拨发半转"
+    },
+    {
+      "id": "XY-041",
+      "name": "鹿力大仙",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Deer-Power Immortal 鹿力大仙, instantly recognizable: pale antler hairpins, gentle brown eyes, moss-green daoist robe, holding a deer-horn whisk, Chechi kingdom, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "mostly back view but face turned clearly to camera, sensual spine curve, one heel lifted",
+      "pose_id": "P09_回身脊线"
+    },
+    {
+      "id": "XY-042",
+      "name": "羊力大仙",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Goat-Power Immortal 羊力大仙, instantly recognizable: cream-white hair, rectangular gold pupils, white-gold daoist robe, holding a ram-horn staff, Chechi kingdom, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "mid-step turn, sleeves or hem swinging, looking at viewer, weight on one leg",
+      "pose_id": "P10_回身迈步"
+    },
+    {
+      "id": "XY-043",
+      "name": "寅将军",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female General Yin 寅将军, instantly recognizable: tiger-orange hair, slit gold eyes, striped orange-black general armor-dress, holding a tiger-head saber, Shuangcha ridge, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: sea-cyan pearl dudou, tide-scale hem, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "walking toward camera, purposeful adult stride, fabric flowing behind, face to lens",
+      "pose_id": "P11_迈步迎镜"
+    },
+    {
+      "id": "XY-044",
+      "name": "熊山君",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Bear Mountain Lord 熊山君, instantly recognizable: dark-brown hair, round amber eyes, brown-gold mountain-lord robe, holding a short bear-claw mace, Shuangcha ridge, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut. Pretty adult bear-lord woman, smooth face, not ugly, not monstrous.",
+      "vibe": "onee",
+      "unique_pose": "arms lightly crossed, elegant contrapposto, head tilted, one hip out, not a side-stock stand",
+      "pose_id": "P12_抱臂斜头"
+    },
+    {
+      "id": "XY-045",
+      "name": "白鹿精",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female White Deer Spirit 白鹿精, instantly recognizable: white hair, pale-blue eyes, white-green deer-spirit dress with antler pins, holding a ginseng branch, forest mist, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "side-sit on stone, one knee raised, chin on knuckles, lazy confident vibe, long legs readable",
+      "pose_id": "P13_石上懒坐"
+    },
+    {
+      "id": "XY-046",
+      "name": "百眼魔君",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Hundred-Eyed Demon Lord 百眼魔君, instantly recognizable: indigo hair, many tiny gold eye-patterns on a embroidered outer shawl (stylized embroidery, not extra faces), violet eyes, dark-gold centipede-king robe, holding a gold cymbal, Hundred-Eye cave, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: olive-bronze dudou, owl-feather stitch, worn with her signature outer pieces still readable. Pretty adult woman, eye-patterns only as embroidery on shawl, not extra eyeballs on skin, not ugly.",
+      "vibe": "onee",
+      "unique_pose": "ascending two steps, looking back, one hand on rail or weapon, long legs emphasized",
+      "pose_id": "P14_登阶回望"
+    },
+    {
+      "id": "XY-047",
+      "name": "杏仙",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Apricot Immortal 杏仙, instantly recognizable: apricot-pink hair, blossom-pink eyes, pale-pink floral immortal dress, holding apricot blossoms, Thorn-Ridge temple, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "holding her signature weapon low at the hip, looking back over shoulder, adult stance",
+      "pose_id": "P15_持械回眸"
+    },
+    {
+      "id": "XY-048",
+      "name": "百花羞公主",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Princess Baihuaxiu 百花羞公主, instantly recognizable: flower-crown black hair, gentle peach eyes, hundred-flower palace dress, holding a silk bouquet, Yellow-Robe manor, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "reclining on one elbow, legs extended and slightly crossed at ankles, looking at camera",
+      "pose_id": "P16_半躺支肘"
+    },
+    {
+      "id": "XY-049",
+      "name": "高翠兰",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Gao Cuilan 高翠兰, instantly recognizable: rustic black-brown hair, warm brown eyes, village-girl teal jacket and apricot skirt, holding a laundry basket, Gao Village, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: red-gold lotus dudou, thin side ties, phoenix-red silk, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "lounging sideways on a throne or rock seat, one leg over the armrest, chin lifted",
+      "pose_id": "P17_王座斜倚"
+    },
+    {
+      "id": "XY-050",
+      "name": "一秤金",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Yichengjin 一秤金, instantly recognizable: clever black hair with gold scale-hairpin, bright black eyes, merchant-girl crimson jacket, holding a small gold steelyard, city street, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "paused mid-stride with one foot on a step, twisting torso to look back, hair swinging",
+      "pose_id": "P18_拔足回看"
+    },
+    {
+      "id": "XY-051",
+      "name": "老龟渡者",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Old Turtle Ferryman 老龟渡者 as adult woman, instantly recognizable: moss-green hair, calm turtle-gold eyes, river-green ferryman robe, holding a bamboo punt pole, wide river dawn, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "one hand touching hair ornament or crown, body in three-quarter, sultry side glance",
+      "pose_id": "P19_抚冠侧目"
+    },
+    {
+      "id": "XY-052",
+      "name": "天河水军",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female Heavenly River Navy 天河水军 as adult woman, instantly recognizable: wet-blue hair, clear water eyes, white-blue naval armor-dress, holding a silver oar-spear, milky-way river, adult 18-plus woman, mature body, long legs, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, Kyoto Animation lighting, huge glossy eyes, pretty doll face, NOT 3D NOT realistic NOT child NOT loli, correct two arms two legs five fingers, NO extra limbs, NO watermark NO text, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: moon-white jade dudou, osmanthus gold thread, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "standing with cloak or sleeves blown open, hip out, facing camera, not T-pose",
+      "pose_id": "P20_披风敞立"
+    },
+    {
+      "id": "XY-053",
+      "name": "如意金箍棒",
+      "type": "物品",
+      "rarity": "UR",
+      "prompt": "The Ruyi Jingu Bang, colossal crimson-and-gold iron staff engraved with coiling dragons, glowing golden bands at both ends, half-embedded in a cracked stone platform, a spiraling golden energy vortex around it, storm clouds and lightning, floating rock debris"
+    },
+    {
+      "id": "XY-054",
+      "name": "芭蕉扇",
+      "type": "物品",
+      "rarity": "SSR",
+      "prompt": "The Banana-Leaf Fan, giant emerald palm-leaf fan with gilded ribs and a jade handle, red silk tassel, a wind vortex spiraling off its edge, flame petals and embers being blown apart, volcanic red sky"
+    },
+    {
+      "id": "XY-055",
+      "name": "九齿钉耙",
+      "type": "物品",
+      "rarity": "SSR",
+      "prompt": "The Nine-Toothed Iron Rake, heavy black-iron rake with nine curved silver teeth, gold cloud engravings along the shaft, driven into tilled earth, moonlit dust motes, faint pink demonic glow"
+    },
+    {
+      "id": "XY-056",
+      "name": "火尖枪",
+      "type": "物品",
+      "rarity": "SSR",
+      "prompt": "The Fire-Tip Spear, slender crimson-gold spear with a flame-shaped blade, fire runes burning along the shaft, red silk streamers tied below the head, hovering within a ring of blazing fire wheels, ember sparks and black smoke"
+    },
+    {
+      "id": "XY-057",
+      "name": "玲珑宝塔",
+      "type": "物品",
+      "rarity": "SSR",
+      "prompt": "The Exquisite Pagoda, miniature seven-tiered golden pagoda with jade eaves and tiny hanging bells, radiating concentric rings of sealing light, sanskrit glyphs orbiting it, floating above a cloud altar"
+    },
+    {
+      "id": "XY-058",
+      "name": "九环锡杖",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "The Nine-Ring Monastic Staff, tall pewter-silver staff topped with a lotus finial and nine jingling rings, wrapped with a saffron prayer ribbon, soft golden buddhist halo, floating sanskrit light glyphs, temple incense smoke"
+    },
+    {
+      "id": "XY-059",
+      "name": "紫金红葫芦",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "The Purple-Gold Red Gourd, plump crimson gourd lacquered with purple-gold patterns and a jade stopper, tied with a knotted yellow cord, tiny wailing souls spiraling into its mouth, eerie violet mist"
+    },
+    {
+      "id": "XY-060",
+      "name": "紧箍儿",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "The Golden Fillet headband, thin radiant gold circlet carved with minute sanskrit, hovering above a stone altar, tightening rings of golden light, faint aura of pain, dark shrine interior"
+    },
+    {
+      "id": "XY-061",
+      "name": "降妖宝杖",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "The Demon-Subduing Crescent Staff, dark steel pole with a crescent moon blade at one end and a spade at the other, blue water runes glowing along its length, river spray droplets frozen mid-air, cold moonlight"
+    },
+    {
+      "id": "XY-062",
+      "name": "混铁棍",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "The Mixed-Iron Cudgel, massive dark iron cudgel engraved with bull heads and bound with bronze bands, chipped from battle, driven into scorched rock, faint red heat glow, drifting ash"
+    },
+    {
+      "id": "XY-063",
+      "name": "紫金铃",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "The Three Purple-Gold Bells, trio of small ornate golden bells on a braided purple cord, ribbons of fire, smoke and sand pouring from their mouths, floating in a dark chamber, sinister glow"
+    },
+    {
+      "id": "XY-064",
+      "name": "金刚琢",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "The Diamond Ring, thick flawless white-jade ring inlaid with gold sutra script, spinning in mid-air, weapons being sucked into its distorting vortex, cold white radiance"
+    },
+    {
+      "id": "XY-065",
+      "name": "七星宝剑",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "The Seven-Star Sword, slender straight jian with seven star studs inlaid along the blade, black lacquer scabbard with silver fittings, standing upright in a stone sword rack, constellation lines glimmering, moonlit shrine"
+    },
+    {
+      "id": "XY-066",
+      "name": "锦澜袈裟",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "The Brocade Kasaya, luxurious embroidered monastic mantle of red and gold with pearl clasps and dragon-cloud patterns, draped over a carved wooden stand, soft holy shimmer, quiet candlelit chamber"
+    },
+    {
+      "id": "XY-067",
+      "name": "通关文牒",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "The Travel Passport, aged yellow parchment scroll covered in vermilion official seals and brush calligraphy, polished wooden roller ends, resting on a worn travel satchel, warm lamplight, drifting dust"
+    },
+    {
+      "id": "XY-068",
+      "name": "人参果",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Ginseng Fruit, small infant-shaped pale golden fruit hanging from a jade-green branch, dewdrops on translucent skin, faint life-energy glow, blurred ancient courtyard tree behind, soft sunbeams"
+    },
+    {
+      "id": "XY-069",
+      "name": "蟠桃",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Immortal Flat Peach, oversized rosy-pink peach with one glossy leaf on a golden offering plate, condensation droplets, drifting pink petals, faint immortal aura, blurred heavenly banquet table"
+    },
+    {
+      "id": "XY-070",
+      "name": "金丹葫芦",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Alchemy Elixir Gourd, small dark-jade gourd on a red cord with a cork stopper, three glowing golden pills floating out of its mouth, alchemical furnace embers, thin smoke trails"
+    },
+    {
+      "id": "XY-071",
+      "name": "净瓶甘露",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "The Purity Vase, elegant pale-jade vase with a slender neck, holy water pouring out in a luminous arc, lotus petals floating in the stream, soft white-gold glow"
+    },
+    {
+      "id": "XY-072",
+      "name": "杨柳枝",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "A blessed Willow Branch, single slender sprig of fresh green willow leaves beaded with dew, laid on a lotus-shaped jade dish, faint blessing light, still water surface"
+    },
+    {
+      "id": "XY-073",
+      "name": "落胎泉",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Water of the Abortion Spring, small clay jar of clear spring water on mossy stone with a bamboo ladle beside it, ripples circling inside, cold cave shrine, pale blue reflected light"
+    },
+    {
+      "id": "XY-074",
+      "name": "照妖镜",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "The Demon-Revealing Mirror, round bronze hand mirror with a beast-face back and jade handle, a faint monstrous silhouette showing in its surface, set on a wooden rack, dim candlelight"
+    },
+    {
+      "id": "XY-075",
+      "name": "金铙",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "The Golden Cymbals, pair of huge gilded ritual cymbals clamped shut to trap light, sanskrit engraving and lotus rims, sealing sparks leaking from the seam, dark temple interior"
+    },
+    {
+      "id": "XY-076",
+      "name": "化斋钵盂",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "The Alms Bowl, simple dark bronze begging bowl with a worn rim holding a few grains of rice, resting on folded saffron cloth beside straw sandals, warm morning light"
+    },
+    {
+      "id": "XY-077",
+      "name": "木鱼念珠",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "A wooden fish block and prayer beads, carved lacquered wooden fish with a small mallet beside a strand of sandalwood beads, on a low meditation table, curling incense smoke, quiet dim hall"
+    },
+    {
+      "id": "XY-078",
+      "name": "灵山大雷音寺",
+      "type": "景物",
+      "rarity": "UR",
+      "prompt": "The Great Thunderclap Monastery on Vulture Peak, colossal golden buddhist temple complex floating above a sea of clouds, thousands of gilded pagodas and lotus terraces, an enormous mandala of light in the sky, rains of golden petals, sanskrit light rings, blinding holy dawn"
+    },
+    {
+      "id": "XY-079",
+      "name": "花果山水帘洞",
+      "type": "景物",
+      "rarity": "SSR",
+      "prompt": "Water Curtain Cave of Flower Fruit Mountain, a huge waterfall veiling a cave mouth carved with a stone plaque, lush peach and banana groves on jagged peaks, monkey silhouettes on the rocks, rainbow mist in the spray, bright summer light"
+    },
+    {
+      "id": "XY-080",
+      "name": "凌霄宝殿",
+      "type": "景物",
+      "rarity": "SSR",
+      "prompt": "Lingxiao Treasure Hall of the Heavenly Palace, colossal jade and gold throne hall on cloud terraces, hundred-step stairway flanked by dragon pillars, ranks of celestial banners and phoenix censers, blinding golden radiance through parting clouds"
+    },
+    {
+      "id": "XY-081",
+      "name": "火焰山",
+      "type": "景物",
+      "rarity": "SR",
+      "prompt": "The Flaming Mountains, endless ridge of blazing red rock with rivers of lava and towering fire tornadoes, cracked scorched earth, heat distortion, ash falling like snow, blood-orange sky"
+    },
+    {
+      "id": "XY-082",
+      "name": "流沙河",
+      "type": "景物",
+      "rarity": "SR",
+      "prompt": "The Flowing Sand River, vast churning river of grey quicksand water, bone-white wreckage and floating skull beads, dead willows on the bank, thick cold mist, pale moonlight"
+    },
+    {
+      "id": "XY-083",
+      "name": "蟠桃园",
+      "type": "景物",
+      "rarity": "SR",
+      "prompt": "The Immortal Peach Orchard, terraced heavenly garden of ancient blossoming peach trees heavy with glowing fruit, jade railings and cloud bridges, drifting petals, distant phoenix birds, golden afternoon light"
+    },
+    {
+      "id": "XY-084",
+      "name": "兜率宫丹房",
+      "type": "景物",
+      "rarity": "SR",
+      "prompt": "The Alchemy Chamber of Doushuai Palace, quiet immortal laboratory with a huge bronze eight-trigram furnace, shelves of gourds and jade bottles, golden pills floating in the air, drifting purple smoke, warm firelight"
+    },
+    {
+      "id": "XY-085",
+      "name": "子母河",
+      "type": "景物",
+      "rarity": "R",
+      "prompt": "The Motherhood River of the Womens Kingdom, calm emerald river winding between pink flowering hills, a small stone dipping platform with a jade ladle, mist over the water, soft rose dawn"
+    },
+    {
+      "id": "XY-086",
+      "name": "高老庄",
+      "type": "景物",
+      "rarity": "R",
+      "prompt": "Gao Village, prosperous rural manor with tiled roofs and red wedding lanterns, ripe millet fields and a turning water wheel, muddy ox-cart path, warm dusk glow, chimney smoke"
+    },
+    {
+      "id": "XY-087",
+      "name": "通天河",
+      "type": "景物",
+      "rarity": "R",
+      "prompt": "The Heaven-Reaching River, immense frozen river under a wintry sky, cracked blue ice sheets with dark water beneath, snow-covered fishing village on the far bank, cold grey light"
+    },
+    {
+      "id": "XY-088",
+      "name": "五指山",
+      "type": "景物",
+      "rarity": "R",
+      "prompt": "Five Fingers Mountain, gigantic stone mountain shaped like a clenched five-fingered hand, a glowing golden sanskrit seal pasted on its peak, weathered cliffs draped with vines, lonely windswept plain, stormy dusk"
+    },
+    {
+      "id": "XY-089",
+      "name": "五庄观",
+      "type": "景物",
+      "rarity": "R",
+      "prompt": "Wuzhuang Temple, secluded daoist monastery of grey tiled halls around a courtyard dominated by an enormous ginseng-fruit tree, stone incense burner, fallen leaves, quiet morning haze"
+    }
+  ]
+}

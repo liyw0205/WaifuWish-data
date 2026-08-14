@@ -1,0 +1,528 @@
+{
+  "series": "北欧",
+  "series_id": "NE",
+  "count": 52,
+  "note": "北欧神话女角色 + 男神成年女体；本命装18+色气剪裁；独立姿势；肚兜按角色配色可选",
+  "cards": [
+    {
+      "id": "NE-001",
+      "name": "弗蕾雅",
+      "type": "人物",
+      "rarity": "UR",
+      "vibe": "onee",
+      "unique_pose": "walking forward then looking back over shoulder, one leg stepped ahead, hips turned, adult contrapposto",
+      "pose_id": "P01_回眸迈步",
+      "prompt": "Female Freyja, Vanir love-and-war goddess, amber-gold long hair, green-gold falcon-cloak eyes, Brisingamen necklace, amber-and-rose cat-drawn-chariot dress, falcon-feather cloak, holding a gold necklace, Folkvangr sunset, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: red-gold lotus dudou, thin side ties, phoenix-red silk, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-002",
+      "name": "弗丽嘉",
+      "type": "人物",
+      "rarity": "UR",
+      "vibe": "onee",
+      "unique_pose": "leaning one shoulder against a pillar or her own signature weapon, hip cocked, one knee bent, eye contact",
+      "pose_id": "P02_扶物扭胯",
+      "prompt": "Female Frigg, Aesir queen, pale-gold coiled hair, calm grey-blue eyes, white-and-sky-blue queen robe with cloud-spinning keys, holding a spinning distaff, Fensalir hall, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-003",
+      "name": "希芙",
+      "type": "人物",
+      "rarity": "UR",
+      "vibe": "onee",
+      "unique_pose": "seated on a high ledge, one knee up, the other leg dangling, relaxed confident adult pose, low camera",
+      "pose_id": "P03_高台坐姿",
+      "prompt": "Female Sif, golden-hair goddess, waist-length spun-gold hair, harvest-gold eyes, green-gold wheat dress, holding a sheaf of wheat, Asgard fields, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-004",
+      "name": "伊登",
+      "type": "人物",
+      "rarity": "UR",
+      "vibe": "girl",
+      "unique_pose": "sitting sideways with long legs crossed at the knee, chin on hand, coy smile, torso to camera",
+      "pose_id": "P04_交腿侧坐",
+      "prompt": "Female Idunn, youth-apple goddess, apple-blonde hair, spring-green eyes, pale-green orchard dress, holding a wooden casket of golden apples, Idavoll orchard, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: moon-white jade dudou, osmanthus gold thread, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-005",
+      "name": "海拉",
+      "type": "人物",
+      "rarity": "UR",
+      "vibe": "onee",
+      "unique_pose": "kneeling on one knee, other foot planted, torso upright, one hand on raised knee, intense eye contact",
+      "pose_id": "P05_单膝跪",
+      "prompt": "Female Hel, half-living half-dead queen, ash-black and bone-white split hair, one living eye one frost eye, black-and-ivory Helheim gown, holding a pale key, misty Hel gate, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-006",
+      "name": "丝卡蒂",
+      "type": "人物",
+      "rarity": "UR",
+      "vibe": "onee",
+      "unique_pose": "leaning forward with hands on knees, teasing adult smile, low camera, clothes stay on",
+      "pose_id": "P06_扶膝前倾",
+      "prompt": "Female Skadi, ski-hunt jotun goddess, ice-white long hair, frost-blue eyes, white-fur winter hunt dress, skis and bow, Thrymheim peaks, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-007",
+      "name": "奥丁",
+      "type": "人物",
+      "rarity": "SSR",
+      "vibe": "onee",
+      "unique_pose": "perched on a railing, one leg dangling, one hand on rail, playful adult glance",
+      "pose_id": "P07_栏杆垂腿",
+      "prompt": "Female Odin as adult woman, storm-grey long hair, one visible eye with an eyepatch, raven-black travel cloak over dark-gold spear dress, Gungnir, Huginn and Muninn, Hlidskjalf, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: black-gold scorpion-thread dudou, amber beads, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-008",
+      "name": "托尔",
+      "type": "人物",
+      "rarity": "SSR",
+      "vibe": "onee",
+      "unique_pose": "half-turn to camera, one hand adjusting hair, other at waist, face fully visible",
+      "pose_id": "P08_拨发半转",
+      "prompt": "Female Thor as adult woman, fiery red braid, fierce sky-blue eyes, navy-and-bronze storm armor-dress, holding Mjolnir, thunderclouds, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut. ANATOMY LOCK exactly two arms two hands holding Mjolnir, two legs, no extra hands, no third arm."
+    },
+    {
+      "id": "NE-009",
+      "name": "洛基",
+      "type": "人物",
+      "rarity": "SSR",
+      "vibe": "onee",
+      "unique_pose": "mostly back view but face turned clearly to camera, sensual spine curve, one heel lifted",
+      "pose_id": "P09_回身脊线",
+      "prompt": "Female scarlet-haired court mage of Asgard, adult 18-plus woman, copper-red long hair, sharp green eyes, dark-green gold embroidered long coat-dress fully worn, sly smile, standing in a night hall, fully clothed elegant gacha splash, 2D anime bishoujo, Fate/Azur Lane, cel-shading, Kyoto Animation lighting, NOT child NOT loli, five fingers, NO watermark, masterpiece. No default dudou; keep her signature green-gold coat in a more alluring adult cut."
+    },
+    {
+      "id": "NE-010",
+      "name": "巴德尔",
+      "type": "人物",
+      "rarity": "SSR",
+      "vibe": "onee",
+      "unique_pose": "mid-step turn, sleeves or hem swinging, looking at viewer, weight on one leg",
+      "pose_id": "P10_回身迈步",
+      "prompt": "Female Baldur as adult woman, sun-gold hair, gentle luminous eyes, white-gold mistletoe-safe robe, holding a pale sun-disk, shining hall, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: white-fox fur-trim dudou, rose inner lining, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-011",
+      "name": "提尔",
+      "type": "人物",
+      "rarity": "SSR",
+      "vibe": "onee",
+      "unique_pose": "walking toward camera, purposeful adult stride, fabric flowing behind, face to lens",
+      "pose_id": "P11_迈步迎镜",
+      "prompt": "Female Tyr as adult woman, wheat-gold hair, one-gloved missing-hand stylized as a gold bracer, steel-blue eyes, red-and-steel war dress, holding a short sword, law-stone, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-012",
+      "name": "海姆达尔",
+      "type": "人物",
+      "rarity": "SSR",
+      "vibe": "onee",
+      "unique_pose": "arms lightly crossed, elegant contrapposto, head tilted, one hip out, not a side-stock stand",
+      "pose_id": "P12_抱臂斜头",
+      "prompt": "Female Heimdall as adult woman, white-gold hair, rainbow-iris eyes, white-and-rainbow bifrost armor-dress, holding Gjallarhorn, rainbow bridge, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-013",
+      "name": "弗雷",
+      "type": "人物",
+      "rarity": "SSR",
+      "vibe": "onee",
+      "unique_pose": "side-sit on stone, one knee raised, chin on knuckles, lazy confident vibe, long legs readable",
+      "pose_id": "P13_石上懒坐",
+      "prompt": "Female Freyr as adult woman, harvest-gold hair, warm green eyes, antler-gold fertility prince dress, holding a shining antler sword or boar token, Alfheim light, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: vermilion shrine dudou, small suzu bell tie, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-014",
+      "name": "布伦希尔德",
+      "type": "人物",
+      "rarity": "SSR",
+      "vibe": "onee",
+      "unique_pose": "ascending two steps, looking back, one hand on rail or weapon, long legs emphasized",
+      "pose_id": "P14_登阶回望",
+      "prompt": "Female Brynhildr, chief valkyrie, night-black hair, steel-violet eyes, black-and-silver winged armor-dress, holding a runed spear, Hindarfjall fire-ring, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-015",
+      "name": "西格伦",
+      "type": "人物",
+      "rarity": "SSR",
+      "vibe": "onee",
+      "unique_pose": "holding her signature weapon low at the hip, looking back over shoulder, adult stance",
+      "pose_id": "P15_持械回眸",
+      "prompt": "Female Sigrún valkyrie, silver-ash hair, storm-grey eyes, blue-silver winged helm-ornament dress, holding a swan-feather spear, battlefield dusk, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut. ANATOMY LOCK two arms two legs, swan-spear in one hand, no extra or dislocated limbs."
+    },
+    {
+      "id": "NE-016",
+      "name": "贡德尔",
+      "type": "人物",
+      "rarity": "SSR",
+      "vibe": "onee",
+      "unique_pose": "reclining on one elbow, legs extended and slightly crossed at ankles, looking at camera",
+      "pose_id": "P16_半躺支肘",
+      "prompt": "Female Gondul valkyrie, dark-red hair, war-gold eyes, crimson-wing armor-dress, holding a chooser-of-slain banner, raven sky, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: wine-red slit dudou, gold cloud piping, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-017",
+      "name": "希尔德",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "lounging sideways on a throne or rock seat, one leg over the armrest, chin lifted",
+      "pose_id": "P17_王座斜倚",
+      "prompt": "Female Hildr valkyrie, battle-blonde hair, fierce teal eyes, teal-steel winged dress, holding a short war-axe, endless battle field, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-018",
+      "name": "米斯特",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "paused mid-stride with one foot on a step, twisting torso to look back, hair swinging",
+      "pose_id": "P18_拔足回看",
+      "prompt": "Female Mist valkyrie, fog-grey hair, pale eyes, mist-white winged cloak-dress, holding a dew-spear, morning fog, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-019",
+      "name": "斯库尔德",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "one hand touching hair ornament or crown, body in three-quarter, sultry side glance",
+      "pose_id": "P19_抚冠侧目",
+      "prompt": "Female Skuld, youngest Norn, ink-black hair, future-violet eyes, black-silver fate dress, holding a blank rune-scroll, Well of Urd, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: ink-violet web-lace dudou, silver spider knot, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-020",
+      "name": "乌尔德",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "standing with cloak or sleeves blown open, hip out, facing camera, not T-pose",
+      "pose_id": "P20_披风敞立",
+      "prompt": "Female Urdr, eldest Norn, silver-white hair, deep-well eyes, ash-grey fate robe, holding the carved past-tablet, Yggdrasil roots, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-021",
+      "name": "薇儿丹蒂",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "sitting on the ground with one knee up, arm resting on the knee, adult idle allure",
+      "pose_id": "P21_坐地支膝",
+      "prompt": "Female Verdandi, present Norn, chestnut hair, calm brown eyes, living-green present dress, holding a weaving shuttle, world-tree loom, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-022",
+      "name": "贡恩",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "leaning both elbows on a high railing, back slightly arched, looking over shoulder",
+      "pose_id": "P22_凭栏远眺",
+      "prompt": "Female Gunnr valkyrie, blood-red hair, sharp amber eyes, dark-red winged dress, holding a battle-horn, slain-field, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: sand-gold dudou, flying-sand cloud pattern, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-023",
+      "name": "南娜",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "raising her signature prop near the shoulder, weight on one hip, teasing smile",
+      "pose_id": "P23_举物过肩",
+      "prompt": "Female Nanna, Baldur's wife, soft gold hair, kind blue eyes, white-lily mourning-love dress, holding a pale flower, Breidablik, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-024",
+      "name": "西格恩",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "seiza-like adult kneel but torso twisted toward camera, hands on thighs, looking up",
+      "pose_id": "P24_跪坐回身",
+      "prompt": "Female Sigyn, loyal wife, ash-brown hair, tired gentle eyes, worn-grey bowl-bearing dress, holding a venom-catching bowl, cave of Loki, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-025",
+      "name": "兰",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "one foot on a higher stone, leaning an elbow on that knee, looking down at viewer",
+      "pose_id": "P25_踏石俯视",
+      "prompt": "Female Ran, sea-net goddess, sea-black-green hair, drowning-teal eyes, dark-teal net dress, holding a drowning-net, storm sea, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: indigo bagua dudou, tiny alchemy-gourd charm, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-026",
+      "name": "诺特",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "caught mid-adjusting her own collar or sash, looking up as if noticed, coy adult face",
+      "pose_id": "P26_整理衣襟",
+      "prompt": "Female Nott, night goddess, midnight-black hair, star-silver eyes, black-velvet night dress with star dust, riding a dark horse silhouette, night sky, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-027",
+      "name": "索尔",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "lying on side on silk or grass, knees slightly bent, head propped on hand, full body in frame",
+      "pose_id": "P27_侧卧曲腿",
+      "prompt": "Female Sol, sun-chariot goddess, blazing copper hair, sun-gold eyes, white-gold sun-disk dress, holding a sun-chariot rein, chasing sky, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-028",
+      "name": "乔德",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "drawing or resting a signature blade across the back, twisted torso, eyes on camera",
+      "pose_id": "P28_回身拔剑",
+      "prompt": "Female Jord, earth-mother, soil-brown braids, moss-green eyes, ochre-and-leaf earth dress, holding a stone blossom, wild ground, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: apricot-blossom dudou, pale pink silk, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-029",
+      "name": "特鲁德",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "holding a signature treasure at chest height, walking slowly, glancing aside",
+      "pose_id": "P29_捧物胸前",
+      "prompt": "Female Thrud, Thor's daughter, red-gold hair, thunder-blue eyes, bronze storm-daughter armor-dress, holding a small hammer, cloud step, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-030",
+      "name": "格丽德",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "back against a pillar, ankles crossed, one heel up, arms behind the pillar",
+      "pose_id": "P30_靠柱交踝",
+      "prompt": "Female Grid, giantess ally, iron-grey hair, steadfast eyes, iron-belt giantess dress, holding Gridarvol staff, mountain hall, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-031",
+      "name": "安格尔波达",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "adult low crouch, signature weapon across knees, sharp upward gaze, not a child squat",
+      "pose_id": "P31_蹲踞持械",
+      "prompt": "Female Angrboda, jotun mother of monsters, dark-russet hair, wolf-gold eyes, ironwood red-black dress, holding a thorn staff, Ironwood, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: ice-blue snow dudou, frost embroidery, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-032",
+      "name": "劳菲",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "gathering long hair over one shoulder while looking back, hip shifted, mid shot to full body",
+      "pose_id": "P32_回眸揽发",
+      "prompt": "Female Laufey, Loki's mother, leaf-brown hair, quiet green eyes, pine-needle jotun dress, holding a birch staff, leaf-island, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut. Young mother-goddess about 24, ANATOMY LOCK two arms two legs, no extra or dislocated limbs."
+    },
+    {
+      "id": "NE-033",
+      "name": "贝斯特拉",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "walking forward then looking back over shoulder, one leg stepped ahead, hips turned, adult contrapposto",
+      "pose_id": "P01_回眸迈步",
+      "prompt": "Female Bestla, frost-mother, ice-blonde hair, ancient blue eyes, frost-rune dress, holding a rime-cup, primordial ice, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-034",
+      "name": "雅恩萨克萨",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "leaning one shoulder against a pillar or her own signature weapon, hip cocked, one knee bent, eye contact",
+      "pose_id": "P02_扶物扭胯",
+      "prompt": "Female Jarnsaxa, iron-sax giantess, iron-black hair, steel eyes, iron-scale dress, holding an iron seax, storm ridge, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: fox-peach silk dudou with gold fox embroidery, loose side strings, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-035",
+      "name": "芬雅",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "seated on a high ledge, one knee up, the other leg dangling, relaxed confident adult pose, low camera",
+      "pose_id": "P03_高台坐姿",
+      "prompt": "Female Fenja, mill-giantess, millstone-gold hair, strong amber eyes, working-gold giantess dress, holding a mill-handle, grotti mill, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-036",
+      "name": "梅雅",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "sitting sideways with long legs crossed at the knee, chin on hand, coy smile, torso to camera",
+      "pose_id": "P04_交腿侧坐",
+      "prompt": "Female Menja, mill-giantess sister, millstone-silver hair, cool grey eyes, silver work dress, holding the other mill-handle, grotti mill, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-037",
+      "name": "格萝亚",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "kneeling on one knee, other foot planted, torso upright, one hand on raised knee, intense eye contact",
+      "pose_id": "P05_单膝跪",
+      "prompt": "Female Groa, seeress, twilight-purple hair, far-seeing eyes, rune-shawl dress, holding a seiðr staff, seer-fire, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: teal dragon-scale dudou, crystal horn clasp, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-038",
+      "name": "艾尔",
+      "type": "人物",
+      "rarity": "SR",
+      "vibe": "onee",
+      "unique_pose": "leaning forward with hands on knees, teasing adult smile, low camera, clothes stay on",
+      "pose_id": "P06_扶膝前倾",
+      "prompt": "Female Eir, healing goddess, clean pale hair, calm green healer eyes, white-and-herb medical dress, holding a healing stone, Lyfjaberg, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-039",
+      "name": "萨迦",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "perched on a railing, one leg dangling, one hand on rail, playful adult glance",
+      "pose_id": "P07_栏杆垂腿",
+      "prompt": "Female Saga, drinking-story goddess, honey-brown hair, listening eyes, mead-hall gold dress, holding a story-cup, Sokkvabekk, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-040",
+      "name": "芙拉",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "half-turn to camera, one hand adjusting hair, other at waist, face fully visible",
+      "pose_id": "P08_拨发半转",
+      "prompt": "Female Fulla, Frigg's handmaid, boxed-gold hair, bright eyes, ivory-and-gold casket-dress, holding Frigg's ashen casket, queen's chamber, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: crimson queen dudou under open phoenix robe, gold frogs, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-041",
+      "name": "格娜",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "mostly back view but face turned clearly to camera, sensual spine curve, one heel lifted",
+      "pose_id": "P09_回身脊线",
+      "prompt": "Female Gna, riding-messenger, wind-brown hair, swift eyes, travel-green riding dress, holding reins of Hofvarpnir, sky-road, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-042",
+      "name": "洛芙恩",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "mid-step turn, sleeves or hem swinging, looking at viewer, weight on one leg",
+      "pose_id": "P10_回身迈步",
+      "prompt": "Female Lofn, gentle-permission goddess, soft pink-gold hair, kind eyes, blush-rose dress, holding a permission-ribbon, quiet grove, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-043",
+      "name": "瓦尔",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "walking toward camera, purposeful adult stride, fabric flowing behind, face to lens",
+      "pose_id": "P11_迈步迎镜",
+      "prompt": "Female Var, oath-witness, ink-black hair, solemn eyes, contract-grey dress, holding an oath-ring, stone circle, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: sea-cyan pearl dudou, tide-scale hem, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-044",
+      "name": "叙恩",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "arms lightly crossed, elegant contrapposto, head tilted, one hip out, not a side-stock stand",
+      "pose_id": "P12_抱臂斜头",
+      "prompt": "Female Syn, door-warden, dark-brown hair, denying eyes, lock-bronze dress, standing at a hall door, holding a key-bar, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-045",
+      "name": "赫林",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "side-sit on stone, one knee raised, chin on knuckles, lazy confident vibe, long legs readable",
+      "pose_id": "P13_石上懒坐",
+      "prompt": "Female Hlin, protector, ash-gold hair, sheltering eyes, cloak-green guard dress, holding a shelter-shawl, refuge grove, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-046",
+      "name": "斯诺特拉",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "ascending two steps, looking back, one hand on rail or weapon, long legs emphasized",
+      "pose_id": "P14_登阶回望",
+      "prompt": "Female Snotra, wise-courtesy, neat black hair, polite eyes, modest-gold courtesy dress, holding a carved cup, hall seat, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: olive-bronze dudou, owl-feather stitch, worn with her signature outer pieces still readable. Young woman about 20, youthful pretty face, not old, not matronly."
+    },
+    {
+      "id": "NE-047",
+      "name": "尼奥尔德",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "holding her signature weapon low at the hip, looking back over shoulder, adult stance",
+      "pose_id": "P15_持械回眸",
+      "prompt": "Female Njord as adult woman, sea-salt blonde hair, harbor-blue eyes, sea-green ship-prince dress, holding a ship-prow charm, Noatun, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-048",
+      "name": "乌勒尔",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "reclining on one elbow, legs extended and slightly crossed at ankles, looking at camera",
+      "pose_id": "P16_半躺支肘",
+      "prompt": "Female Ullr as adult woman, snow-fox hair, hunt-grey eyes, white-green ski-archer dress, holding a yew bow, winter wood, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-049",
+      "name": "维达",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "lounging sideways on a throne or rock seat, one leg over the armrest, chin lifted",
+      "pose_id": "P17_王座斜倚",
+      "prompt": "Female Vidar as adult woman, silent dark hair, quiet strong eyes, thick-soled revenge dress, holding a torn-wolf leather, forest silence, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: red-gold lotus dudou, thin side ties, phoenix-red silk, worn with her signature outer pieces still readable."
+    },
+    {
+      "id": "NE-050",
+      "name": "布拉吉",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "paused mid-stride with one foot on a step, twisting torso to look back, hair swinging",
+      "pose_id": "P18_拔足回看",
+      "prompt": "Female Bragi as adult woman, poet-gold beard stylized as gold hair-ornament, warm eyes, skald-red dress, holding a rune-harp, mead hall, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut. Young pretty skald woman, gold hair-ornament not a beard, smooth face, not ugly, not old."
+    },
+    {
+      "id": "NE-051",
+      "name": "耶梦加得",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "one hand touching hair ornament or crown, body in three-quarter, sultry side glance",
+      "pose_id": "P19_抚冠侧目",
+      "prompt": "Female Jormungandr as adult woman, sea-serpent teal hair, slit sea-gold eyes, scale-teal world-serpent dress, holding a tide-ring, ocean-girdle horizon, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut."
+    },
+    {
+      "id": "NE-052",
+      "name": "苏尔特",
+      "type": "人物",
+      "rarity": "R",
+      "vibe": "onee",
+      "unique_pose": "standing with cloak or sleeves blown open, hip out, facing camera, not T-pose",
+      "pose_id": "P20_披风敞立",
+      "prompt": "Female Surtr as adult woman, ember-black hair, fire-gold eyes, charcoal-and-magma muspell dress, holding a flaming sword, Muspelheim, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT chibi, NOT kid, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: moon-white jade dudou, osmanthus gold thread, worn with her signature outer pieces still readable."
+    }
+  ]
+}

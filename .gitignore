@@ -1,0 +1,11 @@
+# 渠道密钥（本仓库不收录真实 key）
+*.env
+!*.env.example
+config/channel.*.env
+
+# 缓存
+__pycache__/
+*.pyc
+.DS_Store
+.hermes/
+out/

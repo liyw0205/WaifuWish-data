@@ -1,0 +1,823 @@
+{
+  "series": "希腊",
+  "series_id": "GR",
+  "count": 89,
+  "cards": [
+    {
+      "id": "GR-001",
+      "name": "雅典娜",
+      "type": "人物",
+      "rarity": "UR",
+      "prompt": "Female Athena as a YOUNG adult onee-san, about 23, youthful beautiful big-sister, NOT old, NOT middle-aged, NOT wrinkled, NOT stern crone, silver-grey intelligent eyes, elegant brown hair under golden Corinthian helm pushed back, youthful oval face, white-gold peplos armor dress, spear and owl, Parthenon light, young goddess in her prime, adult 18-plus beautiful woman, mature adult body, developed hourglass figure, full bust and hips, long legs, tall adult proportions, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT short teen, NOT chibi, NO text NO watermark, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl. Optional 18+ sensual dudou unique to her: red-gold lotus dudou, thin side ties, phoenix-red silk, worn with her peplos still readable.",
+      "vibe": "onee",
+      "unique_pose": "walking forward then looking back over shoulder, one leg stepped ahead, hips turned, adult contrapposto",
+      "pose_id": "P01_回眸迈步"
+    },
+    {
+      "id": "GR-002",
+      "name": "阿芙洛狄忒",
+      "type": "人物",
+      "rarity": "UR",
+      "prompt": "Female 阿芙洛狄忒, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "leaning one shoulder against a pillar or her own signature weapon, hip cocked, one knee bent, eye contact",
+      "pose_id": "P02_扶物扭胯"
+    },
+    {
+      "id": "GR-003",
+      "name": "阿尔忒弥斯",
+      "type": "人物",
+      "rarity": "UR",
+      "prompt": "Female Artemis, huntress moon goddess, youthful girl-next-door athletic beauty, silver long ponytail, clear focused eyes, short practical chiton with bow, crescent diadem, forest night deer silhouette, adult slender youthful NOT child, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "seated on a high ledge, one knee up, the other leg dangling, relaxed confident adult pose, low camera",
+      "pose_id": "P03_高台坐姿"
+    },
+    {
+      "id": "GR-004",
+      "name": "赫卡忒",
+      "type": "人物",
+      "rarity": "UR",
+      "prompt": "Female Hecate, crossroads witch goddess onee-san, dark twin-torches, midnight hair, mysterious triple-path aura, black-violet peplos, keys and hounds soft focus, moonlit crossroads, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: moon-white jade dudou, osmanthus gold thread, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "sitting sideways with long legs crossed at the knee, chin on hand, coy smile, torso to camera",
+      "pose_id": "P04_交腿侧坐"
+    },
+    {
+      "id": "GR-005",
+      "name": "赫拉",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female 赫拉, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "kneeling on one knee, other foot planted, torso upright, one hand on raised knee, intense eye contact",
+      "pose_id": "P05_单膝跪"
+    },
+    {
+      "id": "GR-006",
+      "name": "珀耳塞福涅",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Persephone, spring and underworld queen, soft girl-next-door face with dual mood, flower crown and dark pomegranate accents, pink-to-black gradient dress, half spring meadow half underworld, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "leaning forward with hands on knees, teasing adult smile, low camera, clothes stay on",
+      "pose_id": "P06_扶膝前倾"
+    },
+    {
+      "id": "GR-007",
+      "name": "尼刻",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Nike, victory goddess, bright girl-next-door athletic smile, short windblown hair, winged sandals, victory wreath and palm, soaring above stadium columns, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: black-gold scorpion-thread dudou, amber beads, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "perched on a railing, one leg dangling, one hand on rail, playful adult glance",
+      "pose_id": "P07_栏杆垂腿"
+    },
+    {
+      "id": "GR-008",
+      "name": "美杜莎",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Medusa reimagined as tragic beautiful gorgon onee-san, living elegant snake hair not ugly, green-gold eyes, marble-temple ruins, bronze shield reflection, slender feminine figure, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "half-turn to camera, one hand adjusting hair, other at waist, face fully visible",
+      "pose_id": "P08_拨发半转"
+    },
+    {
+      "id": "GR-009",
+      "name": "喀耳刻",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female 喀耳刻, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "mostly back view but face turned clearly to camera, sensual spine curve, one heel lifted",
+      "pose_id": "P09_回身脊线"
+    },
+    {
+      "id": "GR-010",
+      "name": "塞勒涅",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Selene, moon driver onee-san, silver hair, pale luminous skin, moon chariot cloak, night sky horses of mist, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: white-fox fur-trim dudou, rose inner lining, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "mid-step turn, sleeves or hem swinging, looking at viewer, weight on one leg",
+      "pose_id": "P10_回身迈步"
+    },
+    {
+      "id": "GR-011",
+      "name": "厄俄斯",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female 厄俄斯, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "walking toward camera, purposeful adult stride, fabric flowing behind, face to lens",
+      "pose_id": "P11_迈步迎镜"
+    },
+    {
+      "id": "GR-012",
+      "name": "缪斯·卡利俄佩",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Calliope muse of epic onee-san, laurel hairband, scroll and stylus, elegant ionian dress, library of stars, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut. Young onee about 22, smooth clear skin, no wrinkles, no pockmarks, not an old auntie. Pretty muse face.",
+      "vibe": "onee",
+      "unique_pose": "arms lightly crossed, elegant contrapposto, head tilted, one hip out, not a side-stock stand",
+      "pose_id": "P12_抱臂斜头"
+    },
+    {
+      "id": "GR-013",
+      "name": "阿耳忒弥斯侍女长",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female chief nymph attendant of Artemis, cute girl-next-door huntress, short chiton, hunting boots, bow, pine forest, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: vermilion shrine dudou, small suzu bell tie, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "side-sit on stone, one knee raised, chin on knuckles, lazy confident vibe, long legs readable",
+      "pose_id": "P13_石上懒坐"
+    },
+    {
+      "id": "GR-014",
+      "name": "赫斯提亚",
+      "type": "人物",
+      "rarity": "SSR",
+      "prompt": "Female Hestia, hearth goddess onee-san, gentle warm eyes, simple modest peplos, eternal hearth flame, cozy temple interior, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "ascending two steps, looking back, one hand on rail or weapon, long legs emphasized",
+      "pose_id": "P14_登阶回望"
+    },
+    {
+      "id": "GR-015",
+      "name": "雅典娜女祭司",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female 雅典娜女祭司, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "holding her signature weapon low at the hip, looking back over shoulder, adult stance",
+      "pose_id": "P15_持械回眸"
+    },
+    {
+      "id": "GR-016",
+      "name": "德尔斐神谕女",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female 德尔斐神谕女, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: wine-red slit dudou, gold cloud piping, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "reclining on one elbow, legs extended and slightly crossed at ankles, looking at camera",
+      "pose_id": "P16_半躺支肘"
+    },
+    {
+      "id": "GR-017",
+      "name": "海宁芙",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female 海宁芙, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "lounging sideways on a throne or rock seat, one leg over the armrest, chin lifted",
+      "pose_id": "P17_王座斜倚"
+    },
+    {
+      "id": "GR-018",
+      "name": "树宁芙",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female dryad tree nymph, girl-next-door freckle-free clear skin, leaf hair ornaments, bark-pattern sash, oak grove, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "paused mid-stride with one foot on a step, twisting torso to look back, hair swinging",
+      "pose_id": "P18_拔足回看"
+    },
+    {
+      "id": "GR-019",
+      "name": "女武纺",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Spartan-inspired woman warrior onee-san, short practical hair, red cloak, spear and round shield, training yard, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: ink-violet web-lace dudou, silver spider knot, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "one hand touching hair ornament or crown, body in three-quarter, sultry side glance",
+      "pose_id": "P19_抚冠侧目"
+    },
+    {
+      "id": "GR-020",
+      "name": "月卫少女",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female moon-guard youth of Artemis band, girl-next-door, silver scarf, short bow, moonlit ruins, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "standing with cloak or sleeves blown open, hip out, facing camera, not T-pose",
+      "pose_id": "P20_披风敞立"
+    },
+    {
+      "id": "GR-021",
+      "name": "爱琴舞女",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female Aegean festival dancer girl-next-door, curly hair flowers, twirling peplos, seaside plaza, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "sitting on the ground with one knee up, arm resting on the knee, adult idle allure",
+      "pose_id": "P21_坐地支膝"
+    },
+    {
+      "id": "GR-022",
+      "name": "葡萄园娘",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female vineyard girl of Dionysian hills, girl-next-door, grape basket, rustic chiton, golden afternoon vines, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: sand-gold dudou, flying-sand cloud pattern, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "leaning both elbows on a high railing, back slightly arched, looking over shoulder",
+      "pose_id": "P22_凭栏远眺"
+    },
+    {
+      "id": "GR-023",
+      "name": "神殿抄写女",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female 神殿抄写女, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "raising her signature prop near the shoulder, weight on one hip, teasing smile",
+      "pose_id": "P23_举物过肩"
+    },
+    {
+      "id": "GR-024",
+      "name": "猫头鹰使者",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female 猫头鹰使者, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "seiza-like adult kneel but torso twisted toward camera, hands on thighs, looking up",
+      "pose_id": "P24_跪坐回身"
+    },
+    {
+      "id": "GR-025",
+      "name": "石榴巫女",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female 石榴巫女, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: indigo bagua dudou, tiny alchemy-gourd charm, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "one foot on a higher stone, leaning an elbow on that knee, looking down at viewer",
+      "pose_id": "P25_踏石俯视"
+    },
+    {
+      "id": "GR-026",
+      "name": "金色羊毛守",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female golden fleece guardian onee-san, lioness aura, Colchis palace steps, fleece glow behind, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "caught mid-adjusting her own collar or sash, looking up as if noticed, coy adult face",
+      "pose_id": "P26_整理衣襟"
+    },
+    {
+      "id": "GR-027",
+      "name": "迷宫导女",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female labyrinth guide girl-next-door, ball of red thread, torch, Crete stone corridors, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "lying on side on silk or grass, knees slightly bent, head propped on hand, full body in frame",
+      "pose_id": "P27_侧卧曲腿"
+    },
+    {
+      "id": "GR-028",
+      "name": "海螺号手",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female conch herald girl-next-door, sounding large shell, cliff shore wind, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: apricot-blossom dudou, pale pink silk, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "drawing or resting a signature blade across the back, twisted torso, eyes on camera",
+      "pose_id": "P28_回身拔剑"
+    },
+    {
+      "id": "GR-029",
+      "name": "月桂诗人",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female laurel poetess onee-san, lyre, bay leaf crown, amphitheater empty seats, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "holding a signature treasure at chest height, walking slowly, glancing aside",
+      "pose_id": "P29_捧物胸前"
+    },
+    {
+      "id": "GR-030",
+      "name": "橄榄园女",
+      "type": "人物",
+      "rarity": "SR",
+      "prompt": "Female olive grove girl-next-door, olive basket, sun hat, Peloponnese hills, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "back against a pillar, ankles crossed, one heel up, arms behind the pillar",
+      "pose_id": "P30_靠柱交踝"
+    },
+    {
+      "id": "GR-031",
+      "name": "神殿清扫娘",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female 神殿清扫娘, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: ice-blue snow dudou, frost embroidery, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "adult low crouch, signature weapon across knees, sharp upward gaze, not a child squat",
+      "pose_id": "P31_蹲踞持械"
+    },
+    {
+      "id": "GR-032",
+      "name": "市集陶女",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female 市集陶女, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "gathering long hair over one shoulder while looking back, hip shifted, mid shot to full body",
+      "pose_id": "P32_回眸揽发"
+    },
+    {
+      "id": "GR-033",
+      "name": "浴场侍女",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female bathhouse attendant girl-next-door, linen towels, steam columns, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut. Young girl-next-door about 20, smooth clear skin, no wrinkles, no pockmarks, not old, not ugly.",
+      "vibe": "onee",
+      "unique_pose": "walking forward then looking back over shoulder, one leg stepped ahead, hips turned, adult contrapposto",
+      "pose_id": "P01_回眸迈步"
+    },
+    {
+      "id": "GR-034",
+      "name": "船坞修补娘",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female shipyard repair girl-next-door, rope and tar brush, wooden hull, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: fox-peach silk dudou with gold fox embroidery, loose side strings, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "leaning one shoulder against a pillar or her own signature weapon, hip cocked, one knee bent, eye contact",
+      "pose_id": "P02_扶物扭胯"
+    },
+    {
+      "id": "GR-035",
+      "name": "羊群少女",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female shepherdess girl-next-door, crook, white sheep soft focus, mountain pasture, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "seated on a high ledge, one knee up, the other leg dangling, relaxed confident adult pose, low camera",
+      "pose_id": "P03_高台坐姿"
+    },
+    {
+      "id": "GR-036",
+      "name": "蜜糖贩",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female honey seller girl-next-door, honeycomb tray, market smile, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "sitting sideways with long legs crossed at the knee, chin on hand, coy smile, torso to camera",
+      "pose_id": "P04_交腿侧坐"
+    },
+    {
+      "id": "GR-037",
+      "name": "花环编织娘",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female garland weaver girl-next-door, flower wreaths, festival prep, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: teal dragon-scale dudou, crystal horn clasp, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "kneeling on one knee, other foot planted, torso upright, one hand on raised knee, intense eye contact",
+      "pose_id": "P05_单膝跪"
+    },
+    {
+      "id": "GR-038",
+      "name": "火炬接力女",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female torch-race athlete girl-next-door, running peplos short, stadium track, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "leaning forward with hands on knees, teasing adult smile, low camera, clothes stay on",
+      "pose_id": "P06_扶膝前倾"
+    },
+    {
+      "id": "GR-039",
+      "name": "神谕学徒",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female 神谕学徒, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "perched on a railing, one leg dangling, one hand on rail, playful adult glance",
+      "pose_id": "P07_栏杆垂腿"
+    },
+    {
+      "id": "GR-040",
+      "name": "柱廊散步娘",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female stoa walker girl-next-door, scroll under arm, long colonnade light, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: crimson queen dudou under open phoenix robe, gold frogs, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "half-turn to camera, one hand adjusting hair, other at waist, face fully visible",
+      "pose_id": "P08_拨发半转"
+    },
+    {
+      "id": "GR-041",
+      "name": "海网织女",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female fishing-net mender girl-next-door, nets on pier, blue harbor, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "mostly back view but face turned clearly to camera, sensual spine curve, one heel lifted",
+      "pose_id": "P09_回身脊线"
+    },
+    {
+      "id": "GR-042",
+      "name": "青铜镜娘",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female bronze-mirror polisher girl-next-door, round mirror shine, workshop, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "mid-step turn, sleeves or hem swinging, looking at viewer, weight on one leg",
+      "pose_id": "P10_回身迈步"
+    },
+    {
+      "id": "GR-043",
+      "name": "马车见习",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female chariot apprentice girl-next-door, reins practice, dusty hippodrome, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: sea-cyan pearl dudou, tide-scale hem, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "walking toward camera, purposeful adult stride, fabric flowing behind, face to lens",
+      "pose_id": "P11_迈步迎镜"
+    },
+    {
+      "id": "GR-044",
+      "name": "医神助手",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female 医神助手, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "arms lightly crossed, elegant contrapposto, head tilted, one hip out, not a side-stock stand",
+      "pose_id": "P12_抱臂斜头"
+    },
+    {
+      "id": "GR-045",
+      "name": "剧场面具娘",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female theater mask girl-next-door, comedy-tragedy masks, stone seats, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "side-sit on stone, one knee raised, chin on knuckles, lazy confident vibe, long legs readable",
+      "pose_id": "P13_石上懒坐"
+    },
+    {
+      "id": "GR-046",
+      "name": "圣泉汲水女",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female 圣泉汲水女, 18-year-old adult woman, pretty adult face, mature adult figure, fully clothed elegant fantasy dress, adult pose, 2D anime bishoujo gacha splash, Fate style clean cel-shading, huge glossy anime eyes, NOT child NOT loli NOT chibi, NO text NO watermark NO logo, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: olive-bronze dudou, owl-feather stitch, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "ascending two steps, looking back, one hand on rail or weapon, long legs emphasized",
+      "pose_id": "P14_登阶回望"
+    },
+    {
+      "id": "GR-047",
+      "name": "壁画学徒",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female fresco apprentice girl-next-door, pigment bowls, palace wall half-painted, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "holding her signature weapon low at the hip, looking back over shoulder, adult stance",
+      "pose_id": "P15_持械回眸"
+    },
+    {
+      "id": "GR-048",
+      "name": "灯油巡夜",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female night oil-lamp patrol onee-san, lamp tray, temple night corridor, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "reclining on one elbow, legs extended and slightly crossed at ankles, looking at camera",
+      "pose_id": "P16_半躺支肘"
+    },
+    {
+      "id": "GR-049",
+      "name": "议事厅侍",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female bouleuterion attendant girl-next-door, wax tablet, civic hall, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: red-gold lotus dudou, thin side ties, phoenix-red silk, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "lounging sideways on a throne or rock seat, one leg over the armrest, chin lifted",
+      "pose_id": "P17_王座斜倚"
+    },
+    {
+      "id": "GR-050",
+      "name": "月祭合唱",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female moon-festival chorus girl-next-door, white dress, candle, night plaza, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "paused mid-stride with one foot on a step, twisting torso to look back, hair swinging",
+      "pose_id": "P18_拔足回看"
+    },
+    {
+      "id": "GR-051",
+      "name": "港湾引航娘",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female harbor pilot girl-next-door, signal flag, lighthouse cliff, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. No default dudou; keep her signature clothes in a more alluring adult cut.",
+      "vibe": "onee",
+      "unique_pose": "one hand touching hair ornament or crown, body in three-quarter, sultry side glance",
+      "pose_id": "P19_抚冠侧目"
+    },
+    {
+      "id": "GR-052",
+      "name": "桂冠店员",
+      "type": "人物",
+      "rarity": "R",
+      "prompt": "Female laurel shop clerk girl-next-door, selling victory wreaths, street stall, anime Greek mythology aesthetic, highly detailed anime, gacha splash art, masterpiece, adult 18-plus beautiful woman, mature adult body, developed figure, long legs, adult clothing and adult pose, 2D anime bishoujo gacha splash, Fate/Azur Lane quality, clean cel-shading, huge glossy anime eyes, pretty adult face, NOT child, NOT loli, NOT petite child body, NOT chibi, NOT kid, NO text NO watermark NO logo NO signature NO title NO seal, masterpiece. 18+ alluring tailored cut of HER OWN signature outfit. A dudou is allowed only if it matches her colors and motifs; NEVER the same generic white belly-band on every girl; NOT identical sheer mist gauze for all. Optional 18+ sensual dudou unique to her: moon-white jade dudou, osmanthus gold thread, worn with her signature outer pieces still readable.",
+      "vibe": "onee",
+      "unique_pose": "standing with cloak or sleeves blown open, hip out, facing camera, not T-pose",
+      "pose_id": "P20_披风敞立"
+    },
+    {
+      "id": "GR-053",
+      "name": "宙斯雷霆",
+      "type": "物品",
+      "rarity": "UR",
+      "prompt": "The Thunderbolt of Zeus as a pure artifact, crystalline lightning spear-bolt sealed in storm glass, pure white-blue electricity, marble pedestal, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-054",
+      "name": "雅典娜神盾",
+      "type": "物品",
+      "rarity": "SSR",
+      "prompt": "The Aegis of Athena, ornate goat-skin shield with golden Medusa gorgoneion center, divine fright aura restrained elegant, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-055",
+      "name": "爱与美腰带",
+      "type": "物品",
+      "rarity": "SSR",
+      "prompt": "Aphrodite's magical girdle cestus, rose-gold embroidered belt with heart gems, floating doves feathers, soft glow, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-056",
+      "name": "阿里阿德涅线团",
+      "type": "物品",
+      "rarity": "SSR",
+      "prompt": "The Clew of Ariadne, endless glowing crimson guiding thread wound in a perfect ball, labyrinth shadow silhouette, soft divine glow, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-057",
+      "name": "潘多拉匣",
+      "type": "物品",
+      "rarity": "SSR",
+      "prompt": "Pandora's pithos jar reimagined as ornate sealed Greek jar, cracks of multicolored hope-light, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-058",
+      "name": "赫尔墨斯双蛇杖",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "Caduceus of Hermes, winged staff with twin serpents, commerce sparkles, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-059",
+      "name": "波塞冬三叉戟",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "Trident of Poseidon, bronze-sea trident with wave engravings, salt spray, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-060",
+      "name": "冥界石榴",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "Pomegranate of the underworld, split fruit glowing ruby seeds, dark silk cloth, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-061",
+      "name": "黄金羊毛",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "Golden Fleece hanging on an oak, pure gold curly fleece, Colchis light, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-062",
+      "name": "阿波罗银弓",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "Silver bow of Apollo, laurel motifs, sunlit arrows quiver, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-063",
+      "name": "狄俄尼索斯酒杯",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "Ornate Dionysian kantharos cup overflowing with starry wine light, grape vines, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-064",
+      "name": "赫菲斯托斯锤",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "Divine forge hammer and tongs set, sparks and lava anvil, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-065",
+      "name": "胜利花冠",
+      "type": "物品",
+      "rarity": "SR",
+      "prompt": "Nike's golden victory wreath, laurel leaves metal, stadium bokeh, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-066",
+      "name": "橄榄油瓶",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Decorated amphora of olive oil, black-figure style, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-067",
+      "name": "陶盘",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Red-figure pottery plate with mythic silhouette art, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-068",
+      "name": "青铜头盔",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Corinthian bronze helm display, crest plume, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-069",
+      "name": "圆形盾",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Aspis round hoplite shield with simple blazon, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-070",
+      "name": "双耳瓶",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Elegant amphora silhouette, geometric patterns, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-071",
+      "name": "油灯",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Greek clay oil lamp flame, night table, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-072",
+      "name": "里拉琴",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Lyre of tortoise shell and strings, soft glow, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-073",
+      "name": "月桂枝",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Fresh laurel branch bound with ribbon, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-074",
+      "name": "海螺号",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Conch shell horn of the sea, foam beads, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-075",
+      "name": "线团",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Simple ball of red guiding thread, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-076",
+      "name": "神殿钥匙",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Ornate temple key on bronze ring, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-077",
+      "name": "投票陶片",
+      "type": "物品",
+      "rarity": "R",
+      "prompt": "Ostrakon pottery shard with carved name marks, no humans, anime mythic still life, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-078",
+      "name": "奥林匹斯山巅",
+      "type": "景物",
+      "rarity": "UR",
+      "prompt": "Summit of Mount Olympus above cloud sea, marble palaces of the gods, golden gate, epic scale, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-079",
+      "name": "德尔斐神殿",
+      "type": "景物",
+      "rarity": "SSR",
+      "prompt": "Sanctuary of Delphi on mountain terraces, Apollo temple columns, omphalos stone, misty cliffs, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-080",
+      "name": "冥河渡口",
+      "type": "景物",
+      "rarity": "SSR",
+      "prompt": "Banks of the River Styx, black water, silent reed boats empty, underworld cypress, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-081",
+      "name": "克里特迷宫",
+      "type": "景物",
+      "rarity": "SR",
+      "prompt": "Labyrinth of Crete interior, endless stone corridors, red thread on floor, torch sconces, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-082",
+      "name": "帕提农外观",
+      "type": "景物",
+      "rarity": "SR",
+      "prompt": "Parthenon-like temple on Acropolis rock at golden hour, ruined-perfect columns, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-083",
+      "name": "爱琴海神殿柱",
+      "type": "景物",
+      "rarity": "SR",
+      "prompt": "Sunken temple columns in clear Aegean water, fish light rays, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-084",
+      "name": "月桂圣林",
+      "type": "景物",
+      "rarity": "SR",
+      "prompt": "Sacred laurel grove of Apollo, silver-green leaves, quiet path, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-085",
+      "name": "雅典市集",
+      "type": "景物",
+      "rarity": "R",
+      "prompt": "Empty ancient agora at dawn, stoas and stalls closed, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-086",
+      "name": "斯巴达训练场",
+      "type": "景物",
+      "rarity": "R",
+      "prompt": "Spartan-style dusty training yard, shields racks, morning light, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-087",
+      "name": "科洛斯港",
+      "type": "景物",
+      "rarity": "R",
+      "prompt": "Ancient harbor with trireme silhouettes docked, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-088",
+      "name": "赫淮斯托斯工坊外",
+      "type": "景物",
+      "rarity": "R",
+      "prompt": "Volcanic forge mountain exterior, chimney sparks, bronze doors, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    },
+    {
+      "id": "GR-089",
+      "name": "埃琉息斯路",
+      "type": "景物",
+      "rarity": "R",
+      "prompt": "Road to Eleusis torch-lined at night, wheat fields, no humans, anime establishing shot, masterpiece",
+      "vibe": "onee"
+    }
+  ]
+}
